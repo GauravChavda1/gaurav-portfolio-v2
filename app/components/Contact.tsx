@@ -66,9 +66,9 @@ export default function Contact() {
           className="text-center mb-16"
         >
           <span className="text-cyan-400 text-sm font-medium uppercase tracking-widest">Get In Touch</span>
-          <h2 className="text-3xl sm:text-4xl font-bold text-white mt-2">Let&apos;s Build Something Together</h2>
+          <h2 className="text-3xl sm:text-4xl font-bold text-white mt-2">Let&apos;s Build Your Next Mobile App</h2>
           <p className="text-slate-400 mt-4 text-lg max-w-xl mx-auto">
-           Open to Flutter Developer roles, freelance projects, and long-term product collaborations.
+            Available for Flutter Developer roles, freelance builds, and long-term product collaborations.
           </p>
         </motion.div>
 
@@ -99,7 +99,7 @@ export default function Contact() {
             {/* Status */}
             <div className="flex items-center gap-2 px-4 py-3 rounded-xl bg-emerald-500/10 border border-emerald-500/20 text-emerald-400 text-sm font-medium mb-10 w-fit">
               <span className="w-2 h-2 rounded-full bg-emerald-400 animate-pulse" />
-              Available for new opportunities
+              Open to Flutter roles and freelance work
             </div>
 
             {/* Contact Links */}
@@ -133,15 +133,15 @@ export default function Contact() {
             {/* CTA Row */}
             <div className="mt-8 pt-8 border-t border-white/5 flex flex-col sm:flex-row items-center justify-between gap-4">
               <p className="text-slate-500 text-sm">
-                Response time:{" "}
-                <span className="text-slate-300">Usually within a few hours </span>
+                <span className="text-slate-300">Email is the best way to reach me.</span>{" "}
+                Usually within a few hours.
               </p>
               <a
                 href="mailto:gauravchavda3430@gmail.com"
                 className="px-6 py-3 rounded-xl font-semibold text-sm bg-gradient-to-r from-cyan-500 to-blue-600 text-white hover:opacity-90 transition-all hover:scale-[1.02] shadow-lg shadow-cyan-500/20 flex items-center gap-2"
               >
                 <Mail size={15} />
-                Send an Email
+                Email Gaurav
               </a>
             </div>
           </div>

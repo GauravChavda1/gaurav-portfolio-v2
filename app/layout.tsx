@@ -21,7 +21,7 @@ export const metadata: Metadata = {
   title: "Gaurav Chavda | Flutter Developer Ahmedabad",
 
   description:
-    "Flutter Developer with 3+ years of experience building production mobile applications using Flutter, Dart, Firebase, REST APIs, MVVM and BLoC. Based in Ahmedabad, India.",
+    "Flutter Developer with 3.5+ years of experience building production mobile applications using Flutter, Dart, Firebase, REST APIs, MVVM and BLoC. Based in Ahmedabad, India.",
 
   keywords: [
     "Gaurav Chavda",
@@ -64,7 +64,7 @@ export const metadata: Metadata = {
     url: "https://gauravchavda.in",
     title: "Gaurav Chavda | Flutter Developer",
     description:
-      "Flutter Developer with 3+ years of experience building high-performance mobile applications with Flutter, Dart, Firebase and modern architecture.",
+      "Flutter Developer with 3.5+ years of experience building high-performance mobile applications with Flutter, Dart, Firebase and modern architecture.",
     siteName: "Gaurav Chavda Portfolio",
 
     images: [
@@ -81,7 +81,7 @@ export const metadata: Metadata = {
     card: "summary_large_image",
     title: "Gaurav Chavda | Flutter Developer",
     description:
-      "Flutter Developer with 3+ years of experience building production mobile applications.",
+      "Flutter Developer with 3.5+ years of experience building production mobile applications.",
     images: ["https://gauravchavda.in/preview.png"],
   },
 };

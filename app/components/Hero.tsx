@@ -1,6 +1,7 @@
 "use client";
 
 import { motion } from "framer-motion";
+import Image from "next/image";
 import { ArrowDown, Mail, Layers, Zap, Star } from "lucide-react";
 import { GithubIcon } from "./GithubIcon";
 import { LinkedInIcon } from "./LinkedInIcon";
@@ -9,7 +10,7 @@ const badges = ["Flutter", "Dart", "Firebase", "REST APIs", "MVVM", "BLoC"];
 
 const statsCards = [
   { icon: <Layers size={16} />, label: "Projects", value: "10+" },
-  { icon: <Zap size={16} />, label: "Experience", value: "3+ Yrs" },
+  { icon: <Zap size={16} />, label: "Experience", value: "3.5+ Yrs" },
   { icon: <Star size={16} />, label: "Award", value: "EotQ" },
 ];
 
@@ -55,15 +56,14 @@ export default function Hero() {
 
             {/* Headline */}
             <motion.h1
+              data-motion-reveal
               initial={{ opacity: 0, y: 30 }}
               animate={{ opacity: 1, y: 0 }}
               transition={{ duration: 0.6, delay: 0.1 }}
               className="text-4xl sm:text-5xl lg:text-6xl font-bold leading-tight mb-6 text-white"
             >
-              Building{" "}
-              <span className="gradient-text">Scalable Mobile</span>
-              <br />
-              Experiences with Flutter
+              Flutter Developer building{" "}
+              <span className="gradient-text">production mobile apps</span>
             </motion.h1>
 
             {/* Sub */}
@@ -74,8 +74,8 @@ export default function Hero() {
               transition={{ duration: 0.6, delay: 0.2 }}
               className="text-slate-400 text-lg leading-relaxed max-w-xl mx-auto lg:mx-0 mb-8"
             >
-              Flutter Developer specializing in high-performance mobile applications,
-              scalable architectures, clean UI systems, and modern user experiences.
+              I build reliable Android and iOS applications with Flutter, clean
+              architecture, Firebase, REST APIs, and thoughtful user experiences.
             </motion.p>
 
             {/* Badges */}
@@ -178,9 +178,15 @@ Resume
 
               {/* Avatar card */}
               <div className="absolute inset-6 rounded-full glass-card glow-border flex items-center justify-center animate-pulse-glow overflow-hidden">
-                <div className="w-full h-full rounded-full bg-gradient-to-br from-[#0a1628] to-[#0d2040] flex items-center justify-center">
-                  <span className="text-6xl sm:text-7xl select-none">👨‍💻</span>
-                </div>
+                <Image
+                  src="/images/gaurav-chavda-portrait.webp"
+                  alt="Gaurav Chavda"
+                  width={256}
+                  height={256}
+                  sizes="(max-width: 640px) 208px, 256px"
+                  className="h-full w-full object-cover object-center"
+                  priority
+                />
               </div>
 
               {/* Floating stat cards */}

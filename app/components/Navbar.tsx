@@ -5,10 +5,10 @@ import { motion } from "framer-motion";
 import { Menu, X } from "lucide-react";
 
 const navLinks = [
-  { label: "About", href: "#about" },
-  { label: "Skills", href: "#skills" },
   { label: "Projects", href: "#projects" },
   { label: "Experience", href: "#experience" },
+  { label: "Skills", href: "#skills" },
+  { label: "About", href: "#about" },
   { label: "Contact", href: "#contact" },
 ];
 
@@ -52,7 +52,7 @@ export default function Navbar() {
   useEffect(() => {
     const handleScroll = () => {
       setScrolled(window.scrollY > 50);
-      const sections = ["about", "skills", "projects", "experience", "contact"];
+      const sections = ["projects", "experience", "skills", "about", "contact"];
       const current = sections.find((s) => {
         const el = document.getElementById(s);
         if (!el) return false;

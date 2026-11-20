@@ -2,6 +2,27 @@
 
 import { motion } from "framer-motion";
 import {
+  BellRing,
+  Bluetooth,
+  Blocks,
+  Braces,
+  Camera,
+  Code2,
+  Database,
+  FolderGit2,
+  Globe2,
+  KeyRound,
+  Link2,
+  MapPin,
+  MapPinned,
+  Printer,
+  Ruler,
+  ScanLine,
+  ShieldCheck,
+  Waypoints,
+  Workflow,
+} from "lucide-react";
+import {
   FaAndroid,
   FaApple,
   FaGitAlt,
@@ -20,15 +41,6 @@ import {
   SiSqlite,
 } from "react-icons/si";
 
-import {
-  HiOutlineCloud,
-  HiOutlineCog,
-  HiOutlineDatabase,
-  HiOutlineLocationMarker,
-  HiOutlineLightningBolt,
-  HiOutlineCode,
-
-} from "react-icons/hi";
 import { FaFlutter } from "react-icons/fa6";
 import { VscCode } from "react-icons/vsc";
 
@@ -45,71 +57,48 @@ const skillGroups = [
     ],
   },
   {
-    title: "State Management",
-    icon: <HiOutlineCog />,
+    title: "Architecture & State",
+    icon: <Workflow />,
     color: "purple",
     skills: [
-      { name: "Provider", icon: "⚛️" },
-      { name: "GetX", icon: "✖️" },
-      { name: "BLoC", icon: "🔷" },
-      { name: "MVVM", icon: "🛡️" },
+      { name: "MVVM", icon: <Blocks /> },
+      { name: "Clean Architecture", icon: <Workflow /> },
+      { name: "BLoC", icon: <Braces /> },
+      { name: "Provider", icon: <Code2 /> },
+      { name: "GetX", icon: <Code2 /> },
+      { name: "Repository", icon: <FolderGit2 /> },
+      { name: "Dependency Injection", icon: <Waypoints /> },
     ],
   },
   {
-    title: "Backend & Services",
-    icon: <HiOutlineCloud />,
+    title: "Backend & Data",
+    icon: <Database />,
     color: "blue",
     skills: [
       { name: "Firebase", icon: <SiFirebase /> },
-      { name: "REST APIs", icon: "🌐" },
-      { name: "FCM", icon: "☁️" },
-      { name: "Auth", icon: "🛡️" },
-    ],
-  },
-  {
-    title: "Database & Storage",
-    icon: <HiOutlineDatabase />,
-    color: "green",
-    skills: [
+      { name: "REST APIs", icon: <Globe2 /> },
+      { name: "FCM", icon: <BellRing /> },
+      { name: "Authentication", icon: <ShieldCheck /> },
       { name: "Firestore", icon: <SiFirebase /> },
       { name: "SQLite", icon: <SiSqlite /> },
       { name: "Hive", icon: <SiHive /> },
-      { name: "SharedPrefs", icon: "⚙️" },
+      { name: "Shared Preferences", icon: <KeyRound /> },
     ],
   },
   {
-    title: "Maps & Location",
-    icon: <HiOutlineLocationMarker />,
+    title: "Mobile Integrations",
+    icon: <Link2 />,
     color: "pink",
     skills: [
       { name: "Google Maps", icon: <SiGooglemaps /> },
-      { name: "Geolocation", icon: "📍" },
-      { name: "Places API", icon: "🗺️" },
-      { name: "Distance Calc", icon: "📏" },
-    ],
-  },
-  {
-    title: "Advanced Features",
-    icon: <HiOutlineLightningBolt />,
-    color: "yellow",
-    skills: [
-      { name: "Bluetooth", icon: "📶" },
-      { name: "WiFi Printing", icon: "🖨️" },
-      { name: "OCR", icon: "📸" },
-      { name: "AR", icon: "🥽" },
-      { name: "Camera", icon: "📷" },
-      { name: "Deep Linking", icon: "🔗" },
-    ],
-  },
-  {
-    title: "Architecture",
-    icon: <HiOutlineCode />,
-    color: "violet",
-    skills: [
-      { name: "Clean Architecture", icon: "🏛️" },
-      { name: "Repository", icon: "📁" },
-      { name: "Dependency Injection", icon: "🧩" },
-      { name: "Modular Code", icon: "⚡" },
+      { name: "Geolocation", icon: <MapPin /> },
+      { name: "Places API", icon: <MapPinned /> },
+      { name: "Distance Calculation", icon: <Ruler /> },
+      { name: "Bluetooth", icon: <Bluetooth /> },
+      { name: "Wi-Fi Printing", icon: <Printer /> },
+      { name: "OCR", icon: <ScanLine /> },
+      { name: "Camera", icon: <Camera /> },
+      { name: "Deep Linking", icon: <Link2 /> },
     ],
   },
   {

@@ -5,15 +5,16 @@ import Image from "next/image";
 import { motion } from "framer-motion";
 import { useInView } from "framer-motion";
 import { useRef } from "react";
-import { ArrowUpRight } from "lucide-react";
-import { GithubIcon } from "./GithubIcon";
+import { Apple, ArrowUpRight } from "lucide-react";
 
 const projects = [
   {
     title: "DigiCash Wallet App",
-    playStore: "https://play.google.com/store/apps/details?id=com.digicash.digital.digicash",// ← replace with real ID
+    playStore: "https://play.google.com/store/apps/details?id=com.digicash.digital.digicash&hl=en_IN",
+    playStoreLabel: "Merchant App",
+    customerPlayStore: "https://play.google.com/store/apps/details?id=com.digicash.customerapp.digicash_customer&hl=en_IN",
     description:
-      "A secure fintech wallet application with full wallet management, PIN reset flows, and biometric authentication. Built with Provider + MVVM architecture for clean separation of concerns.",
+      "A secure fintech wallet platform with dedicated Merchant and Customer apps. Includes wallet management, PIN reset flows, and biometric authentication, built with Provider and MVVM architecture.",
     tags: ["Flutter", "Provider", "MVVM", "Firebase", "Biometrics"],
     logo: "/images/digicash-logo.png",  // ← emoji ki jagah
     gradient: "from-green-500/20 to-emerald-600/20",  // ← cyan → green
@@ -24,8 +25,9 @@ const projects = [
   {
     title: "SunooSakhi Community",
     playStore: "https://play.google.com/store/apps/details?id=com.sunoosakhi.app",
+    appStore: "https://apps.apple.com/in/app/sunoosakhi/id6797490475",
     description:
-      "Women-focused social and community platform enabling safe communication and connections. Built with a future-ready, scalable Flutter architecture for rapid feature expansion.",
+      "Women-focused social and community platform enabling safe communication and connections. Available on Google Play and the App Store, built with a scalable Flutter architecture for rapid feature expansion.",
     tags: ["Flutter", "GetX", "Firebase", "Chat", "Community"],
     logo: "/images/sunoosakhi-logo.png",  // ← emoji ki jagah
     gradient: "from-pink-500/20 to-purple-600/20",
@@ -53,17 +55,18 @@ accent: "#ef4444",
 {
   title: "CricPG - Live Cricket",
   playStore: "https://play.google.com/store/apps/details?id=com.iottive.cricket_app",
+  appStore: "https://apps.apple.com/in/app/cricpg/id6468638424?l=mr&platform=watch",
   description:
-    "Real-time cricket score app using WebSocket connections for instant live match updates — no polling, pure push-based data. Features live scores, upcoming matches, and complete past match history.",
+    "Real-time cricket score app with 5K+ downloads on Google Play. Built with WebSockets for instant live match updates, plus live scores, upcoming matches, and complete past match history on Android and iOS.",
   tags: ["Flutter", "WebSocket", "Real-time", "REST APIs", "Sports Tech"],
    logo: "/images/cricpg-logo.png",  // ← emoji ki jagah
  gradient: "from-blue-500/20 to-indigo-600/20",
 border: "border-blue-500/30",
 accent: "#3b82f6",
   highlights: [
+    "5K+ downloads on Google Play",
     "WebSocket — live scores without polling",
-    "Live, upcoming & past matches",
-    "Real-time push data architecture",
+    "Available on Google Play and the App Store",
   ],
 },
 
@@ -129,28 +132,27 @@ export default function Projects() {
     />
   </div>
                 <div className="flex gap-2 opacity-100 [@media(hover:hover)_and_(pointer:fine)]:opacity-0 group-hover:opacity-100 group-focus-within:opacity-100 transition-opacity [&_a:focus-visible]:outline-2 [&_a:focus-visible]:outline-offset-2 [&_a:focus-visible]:outline-cyan-400">
-                  {/* GitHub link */}
-                  <a
-                    href="https://github.com/GauravChavda1"
-                    target="_blank"
-                    rel="noopener noreferrer"
-                    className="w-8 h-8 rounded-lg bg-white/5 border border-white/10 flex items-center justify-center text-slate-400 hover:text-white transition-colors"
-                    title="GitHub profile"
-                    aria-label="Visit Gaurav Chavda’s GitHub profile"
-                  >
-                    <GithubIcon size={14} />
-                  </a>
-
-                  {/* Play Store link — only shown if playStore URL exists */}
                   {project.playStore && (
                     <a href={project.playStore}
                       target="_blank"
                       rel="noopener noreferrer"
                       className="w-8 h-8 rounded-lg bg-white/5 border border-white/10 flex items-center justify-center text-slate-400 hover:text-green-400 transition-colors"
-                      title="View on Play Store"
+                      title="View on Google Play"
                       aria-label={`View ${project.title} on Google Play`}
                     >
                       <ArrowUpRight size={14} />
+                    </a>
+                  )}
+                  {project.appStore && (
+                    <a
+                      href={project.appStore}
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      className="w-8 h-8 rounded-lg bg-white/5 border border-white/10 flex items-center justify-center text-slate-400 hover:text-white transition-colors"
+                      title="View on the App Store"
+                      aria-label={`View ${project.title} on the App Store`}
+                    >
+                      <Apple size={14} />
                     </a>
                   )}
                 </div>
@@ -181,21 +183,47 @@ export default function Projects() {
                 ))}
               </div>
 
-              {/* Play Store badge — shown inline below tags */}
-             {project.playStore && (
-  
-   <a href={project.playStore}
-    target="_blank"
-    rel="noopener noreferrer"
-    className="inline-flex items-center gap-1.5 mt-3 px-3 py-1.5 rounded-lg text-xs font-medium transition-colors"
-    style={{ background: "rgba(1,135,80,0.15)", color: "#4ade80", border: "1px solid rgba(74,222,128,0.2)" }}
-  >
-    <svg width="12" height="12" viewBox="0 0 24 24" fill="currentColor">
-      <path d="M3 20.5v-17c0-.83 1-.83 1.5-.5l15 8.5-15 8.5c-.5.33-1.5.33-1.5-.5z"/>
-    </svg>
-    Play Store
-  </a>
-)}
+              <div className="mt-3 flex flex-wrap gap-2">
+                {project.playStore && (
+                  <a
+                    href={project.playStore}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className="inline-flex items-center gap-1.5 rounded-lg px-3 py-1.5 text-xs font-medium transition-colors"
+                    style={{ background: "rgba(1,135,80,0.15)", color: "#4ade80", border: "1px solid rgba(74,222,128,0.2)" }}
+                  >
+                    <svg width="12" height="12" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                      <path d="M3 20.5v-17c0-.83 1-.83 1.5-.5l15 8.5-15 8.5c-.5.33-1.5.33-1.5-.5z" />
+                    </svg>
+                    {project.playStoreLabel ?? "Google Play"}
+                  </a>
+                )}
+                {project.customerPlayStore && (
+                  <a
+                    href={project.customerPlayStore}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className="inline-flex items-center gap-1.5 rounded-lg px-3 py-1.5 text-xs font-medium transition-colors"
+                    style={{ background: "rgba(1,135,80,0.15)", color: "#4ade80", border: "1px solid rgba(74,222,128,0.2)" }}
+                  >
+                    <svg width="12" height="12" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                      <path d="M3 20.5v-17c0-.83 1-.83 1.5-.5l15 8.5-15 8.5c-.5.33-1.5.33-1.5-.5z" />
+                    </svg>
+                    Customer App
+                  </a>
+                )}
+                {project.appStore && (
+                  <a
+                    href={project.appStore}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className="inline-flex items-center gap-1.5 rounded-lg border border-white/15 bg-white/5 px-3 py-1.5 text-xs font-medium text-slate-200 transition-colors hover:bg-white/10"
+                  >
+                    <Apple size={12} aria-hidden="true" />
+                    App Store
+                  </a>
+                )}
+              </div>
             </motion.div>
           ))}
         </div>

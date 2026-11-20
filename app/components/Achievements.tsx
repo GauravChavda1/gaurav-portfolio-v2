@@ -3,7 +3,7 @@
 import { motion } from "framer-motion";
 import { useInView } from "framer-motion";
 import { useRef } from "react";
-import { Award, GraduationCap, Layers, Rocket, Shield, Smartphone } from "lucide-react";
+import { Award, Download, Smartphone } from "lucide-react";
 
 const achievements = [
   {
@@ -15,44 +15,20 @@ const achievements = [
     iconColor: "text-amber-400",
   },
   {
-    icon: <GraduationCap size={24} />,
-    title: "MSc in Information Technology",
-    description: "Advanced academic foundation in software engineering, mobile development, and computer science.",
-    color: "from-cyan-500/20 to-blue-600/20",
-    border: "border-cyan-500/30",
-    iconColor: "text-cyan-400",
-  },
-  {
-    icon: <Smartphone size={24} />,
-    title: "Cross-Platform Expertise",
-    description: "Proficient in delivering consistent, native-quality experiences on both iOS and Android.",
+    icon: <Download size={24} />,
+    title: "5K+ CricPG Downloads",
+    description: "Built a real-time cricket score experience that has reached more than 5,000 downloads on Google Play.",
     color: "from-blue-500/20 to-indigo-600/20",
     border: "border-blue-500/30",
     iconColor: "text-blue-400",
   },
   {
-    icon: <Rocket size={24} />,
-    title: "Production Deployments",
-    description: "Multiple apps shipped to the Google Play Store, from concept to live production.",
-    color: "from-indigo-500/20 to-purple-600/20",
-    border: "border-indigo-500/30",
-    iconColor: "text-indigo-400",
-  },
-  {
-    icon: <Layers size={24} />,
-    title: "Architecture Mastery",
-    description: "Deep expertise in MVVM, Clean Architecture, BLoC, GetX, and Provider patterns.",
-    color: "from-purple-500/20 to-pink-600/20",
-    border: "border-purple-500/30",
-    iconColor: "text-purple-400",
-  },
-  {
-    icon: <Shield size={24} />,
-    title: "Fintech & SaaS Experience",
-    description: "Delivered secure, scalable applications in demanding fintech and multi-tenant SaaS environments.",
-    color: "from-emerald-500/20 to-teal-600/20",
-    border: "border-emerald-500/30",
-    iconColor: "text-emerald-400",
+    icon: <Smartphone size={24} />,
+    title: "Android & iOS Releases",
+    description: "Delivered production mobile apps on Google Play and the App Store, including CricPG and SunooSakhi.",
+    color: "from-cyan-500/20 to-blue-600/20",
+    border: "border-cyan-500/30",
+    iconColor: "text-cyan-400",
   },
 ];
 
@@ -72,8 +48,8 @@ export default function Achievements() {
           transition={{ duration: 0.6 }}
           className="mb-16"
         >
-          <span className="text-cyan-400 text-sm font-medium uppercase tracking-widest">Recognition</span>
-          <h2 className="text-3xl sm:text-4xl font-bold text-white mt-2">Achievements & Highlights</h2>
+          <span className="text-cyan-400 text-sm font-medium uppercase tracking-widest">Highlights</span>
+          <h2 className="text-3xl sm:text-4xl font-bold text-white mt-2">Results That Matter</h2>
         </motion.div>
 
         <div className="grid sm:grid-cols-2 lg:grid-cols-3 gap-5">

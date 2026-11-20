@@ -13,13 +13,13 @@ const experiences = [
     company: "TD TECH SOLUTIONS, Ahmedabad",
     period: "Dec 2024 – Present",
     description:
-"Designed and developed production-grade Flutter applications across fintech, SaaS, community platforms, IoT, and AR domains. Contributed to architecture discussions and delivered scalable mobile experiences."
-   , achievements: [
-      "Built 6+ production Flutter apps shipped to real users",
-      "Implemented MVVM and Clean Architecture patterns across projects",
+      "Build and release Flutter applications used in fintech, HR technology, community, IoT, and sports products.",
+    achievements: [
+      "Shipped 6+ production Flutter apps to real users",
+      "Established MVVM and Clean Architecture patterns across projects",
       "Integrated Firebase, REST APIs, Bluetooth, and Google Maps",
-     "Improved application performance through widget optimization and efficient state management.",
-      "Collaborated cross-functionally with design and backend teams",
+      "Improved responsiveness through widget optimization and efficient state management",
+      "Partnered with design and backend teams to deliver complete features",
     ],
     badge: { icon: <Star size={12} />, text: "Employee of the Quarter", color: "text-amber-400 border-amber-500/30 bg-amber-500/10" },
   },
@@ -30,12 +30,12 @@ const experiences = [
     company: "BATSYS PVT LTD",
     period: "MARCH 2024 – SEPTEMBER 2024",
     description:
-      "Maintained and enhanced existing Flutter codebases, addressing technical debt while adding new features. Gained deep experience in debugging complex state management and improving app performance.",
+      "Improved existing Flutter applications by resolving technical debt, stabilizing state management, and delivering new product features.",
     achievements: [
-      "Refactored legacy Provider code to cleaner BLoC architecture",
-      "Resolved critical bugs and stability issues through proactive debugging.",
-      "Added new feature modules without breaking existing functionality",
-      "Collaborated in agile sprint cycles with clear delivery timelines",
+      "Refactored legacy Provider code into a clearer BLoC architecture",
+      "Resolved stability issues through systematic debugging",
+      "Delivered new modules without disrupting existing functionality",
+      "Worked in agile sprints with defined delivery timelines",
     ],
   },
 {
@@ -45,16 +45,13 @@ const experiences = [
   company: "IOTTIVE PVT LTD",
   period: "JANUARY 2023 – FEBRUARY 2024",
   description:
-    "Started my professional Flutter journey by learning and applying Flutter development in real-world projects. Worked on mobile applications using Provider and MVVM architecture, integrated REST APIs, handled real-time data using WebSockets, and gained exposure to IoT-based solutions.",
+    "Built core Flutter features for real-world products, including real-time cricket data, REST API integrations, and IoT-related mobile workflows.",
   achievements: [
-    "Developed and maintained Flutter applications using Provider state management",
-    "Implemented MVVM architecture for scalable and maintainable code",
-    "Built a live cricket score application with real-time match updates",
-    "Integrated WebSocket connections for instant data synchronization",
-    "Worked with REST APIs and JSON data parsing",
-    "Gained hands-on exposure to IoT concepts and device communication",
-    "Collaborated with senior developers and participated in code reviews",
-    "Learned Flutter best practices, debugging, and performance optimization",
+    "Developed and maintained Flutter applications using Provider and MVVM",
+    "Built live cricket features using WebSocket data synchronization",
+    "Integrated REST APIs and JSON data into production screens",
+    "Contributed to IoT device communication workflows",
+    "Participated in code reviews, debugging, and performance improvements",
   ],
 },
   {
@@ -64,11 +61,11 @@ const experiences = [
     company: "Gujarat University, Gujarat, India",
     period: "2021 – 2023",
     description:
-      "Advanced studies in software engineering, database systems, networking, and mobile application development. Graduation project focused on mobile app architecture and cross-platform development.",
+      "Advanced study in software engineering, databases, networking, and mobile application development.",
     achievements: [
-      "Specialized in mobile application development",
-      "Strong foundation in data structures and algorithms",
-      "Project work in cross-platform mobile architectures",
+      "Focused on mobile application development",
+      "Built a foundation in data structures and algorithms",
+      "Completed project work in cross-platform mobile architecture",
     ],
   },
 ];

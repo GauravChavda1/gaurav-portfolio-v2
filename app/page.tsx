@@ -41,10 +41,10 @@ export default function Home() {
       />
       <Navbar />
       <Hero />
-      <About />
-      <Skills />
       <Projects />
       <Experience />
+      <Skills />
+      <About />
       <Achievements />
       <Contact />
       <Footer />
