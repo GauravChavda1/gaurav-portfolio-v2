@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import Script from "next/script";
 import { DM_Sans, Syne } from "next/font/google";
 import "./globals.css";
 
@@ -93,7 +94,13 @@ export default function RootLayout({
 }>) {
   return (
     <html lang="en" className={`${dmSans.variable} ${syne.variable}`}>
-      <body>{children}</body>
+      <body>
+        {children}
+        <Script
+          src="https://chatbot.tdtech.in/embedjs/LYZAFZVDgIkappc_9694Jw/embed.js"
+          strategy="afterInteractive"
+        />
+      </body>
     </html>
   );
 }
