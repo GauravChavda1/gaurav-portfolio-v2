@@ -104,7 +104,7 @@ const screenshots = [
 ];
 
 const androidApkUrl =
-  "https://github.com/GauravChavda1/gaurav-portfolio-v2/releases/download/paisaflow-v1.0.0-build1/PaisaFlow-Android-1.0.0.apk";
+  "https://github.com/GauravChavda1/gaurav-portfolio-v2/releases/download/paisaflow-v1.0.0-build2/PaisaFlow-Android-1.0.0.apk";
 
 export default function PaisaFlowPage() {
   return (
