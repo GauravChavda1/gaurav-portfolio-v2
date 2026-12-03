@@ -16,6 +16,7 @@ const syne = Syne({
 });
 
 export const metadata: Metadata = {
+  metadataBase: new URL("https://gauravchavda.in"),
   icons: {
     icon: { url: "/favicon.png", type: "image/png", sizes: "256x256" },
   },

@@ -1,0 +1,22 @@
+.page { min-height: 100vh; color: #17334d; background: #f7faff; font-family: Arial, Helvetica, sans-serif; }
+.header { max-width: 1080px; margin: 0 auto; padding: 25px 28px; display: flex; align-items: center; justify-content: space-between; border-bottom: 1px solid #dce9f4; }
+.brand { display: inline-flex; align-items: center; gap: 10px; color: #15334f; text-decoration: none; font-size: 18px; font-weight: 800; letter-spacing: -.04em; }
+.brandMark { display: grid; width: 35px; height: 35px; place-items: center; border-radius: 12px; color: white; background: linear-gradient(135deg, #11c5ad, #3998e4); }
+.back { color: #187eb9; text-decoration: none; font-size: 13px; font-weight: 700; }
+.article { max-width: 790px; margin: 0 auto; padding: 74px 28px 90px; }
+.kicker { color: #168dbe; font-size: 11px; font-weight: 800; letter-spacing: .16em; }
+.article h1 { margin: 14px 0 8px; color: #15334f; font-size: clamp(42px, 7vw, 62px); letter-spacing: -.07em; line-height: 1; }
+.updated { margin: 0 0 28px; color: #839892; font-size: 13px; }
+.intro { margin-bottom: 38px; padding: 20px 22px; border: 1px solid #d6e8f5; border-radius: 17px; background: #eaf5fc; color: #4b6781; font-size: 16px; line-height: 1.75; }
+.article section { padding: 25px 0; border-top: 1px solid #dce8f2; }
+.article h2 { margin: 0 0 11px; color: #1e4564; font-size: 20px; letter-spacing: -.035em; }
+.article p, .article li { color: #5e7489; font-size: 14px; line-height: 1.8; }
+.article p { margin: 10px 0; }
+.article ul { margin: 10px 0 0; padding-left: 22px; }
+.article li { padding: 2px 0 2px 4px; }
+.article a { color: #167db7; font-weight: 650; text-underline-offset: 3px; }
+.notice { margin-top: 28px; padding: 17px 20px; border-left: 3px solid #e0a74e; border-radius: 0 12px 12px 0; background: #fff7e9; color: #776341; font-size: 12px; line-height: 1.7; }
+.external { margin-top: 18px !important; font-size: 12px !important; }
+.footer { max-width: 1080px; margin: 0 auto; padding: 22px 28px 30px; display: flex; justify-content: space-between; gap: 15px; border-top: 1px solid #dce9f4; color: #8799aa; font-size: 11px; }
+.footer a { color: #167db7; text-decoration: none; font-weight: 700; }
+@media (max-width: 600px) { .header { padding: 18px; } .article { padding: 48px 20px 65px; } .intro { font-size: 14px; } .footer { padding: 20px; } }
