@@ -47,7 +47,7 @@ export async function generateMetadata({ params }: { params: Promise<{ slug: str
   const { slug } = await params;
   const project = projects[slug as Slug];
   if (!project) return { title: "Project not found | Gaurav Chavda" };
-  return { title: `${project.title} | ${project.keyword} | Gaurav Chavda`, description: project.description, alternates: { canonical: `https://gauravchavda.in/projects/${slug}` } };
+  return { title: `${project.title} | ${project.keyword}`, description: project.description, alternates: { canonical: `https://gauravchavda.in/projects/${slug}` } };
 }
 
 export default async function ProjectPage({ params }: { params: Promise<{ slug: string }> }) {

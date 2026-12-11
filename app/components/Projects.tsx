@@ -129,7 +129,7 @@ export default function Projects() {
                  <div className="w-12 h-12 rounded-xl overflow-hidden border border-white/10">
     <Image
       src={project.logo}
-      alt={project.title}
+      alt={`${project.title} app logo`}
       width={48}
       height={48}
       className="w-full h-full object-cover"

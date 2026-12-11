@@ -20,23 +20,10 @@ export const metadata: Metadata = {
   icons: {
     icon: { url: "/favicon.png", type: "image/png", sizes: "256x256" },
   },
-  title: "Gaurav Chavda | Flutter Developer in Ahmedabad | Android & iOS Apps",
+  title: "Gaurav Chavda | Flutter Developer in Ahmedabad",
 
   description:
     "Flutter Developer in Ahmedabad with 4+ years of experience building Android and iOS apps with Flutter, Firebase, REST APIs, WebSockets, MVVM, and BLoC.",
-
-  keywords: [
-    "Gaurav Chavda",
-    "Flutter Developer",
-    "Flutter Developer Ahmedabad",
-    "Dart Developer",
-    "Mobile App Developer",
-    "Firebase",
-    "MVVM",
-    "BLoC",
-    "Flutter freelancer India",
-    "Cross-platform mobile developer",
-  ],
 
   authors: [
     {
