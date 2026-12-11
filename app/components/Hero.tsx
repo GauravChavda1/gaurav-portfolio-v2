@@ -11,7 +11,7 @@ const badges = ["Flutter", "Dart", "Firebase", "REST APIs", "MVVM", "BLoC"];
 const statsCards = [
   { icon: <Layers size={16} />, label: "Projects", value: "10+" },
   { icon: <Zap size={16} />, label: "Experience", value: "4+ Yrs" },
-  { icon: <Star size={16} />, label: "Award", value: "EotQ" },
+  { icon: <Star size={16} />, label: "Award", value: "Employee of the Quarter" },
 ];
 
 export default function Hero() {
@@ -74,8 +74,8 @@ export default function Hero() {
               transition={{ duration: 0.6, delay: 0.2 }}
               className="text-slate-400 text-lg leading-relaxed max-w-xl mx-auto lg:mx-0 mb-8"
             >
-              I build reliable Android and iOS applications with Flutter, clean
-              architecture, Firebase, REST APIs, and thoughtful user experiences.
+              I am a freelance Flutter developer building reliable Android and iOS
+              applications with clean architecture, Firebase, REST APIs, and thoughtful user experiences.
             </motion.p>
 
             {/* Badges */}

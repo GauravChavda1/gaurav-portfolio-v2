@@ -16,7 +16,8 @@ const projects = [
     description:
       "A secure fintech wallet platform with dedicated Merchant and Customer apps. Includes wallet management, PIN reset flows, and biometric authentication, built with Provider and MVVM architecture.",
     tags: ["Flutter", "Provider", "MVVM", "Firebase", "Biometrics"],
-    logo: "/images/digicash-logo.png",  // ← emoji ki jagah
+    logo: "/images/digicash-logo.png",
+    slug: "digicash",
     gradient: "from-green-500/20 to-emerald-600/20",  // ← cyan → green
   border: "border-green-500/30",                     // ← cyan → green
   accent: "#22c55e", 
@@ -29,7 +30,8 @@ const projects = [
     description:
       "Women-focused social and community platform enabling safe communication and connections. Available on Google Play and the App Store, built with a scalable Flutter architecture for rapid feature expansion.",
     tags: ["Flutter", "GetX", "Firebase", "Chat", "Community"],
-    logo: "/images/sunoosakhi-logo.png",  // ← emoji ki jagah
+    logo: "/images/sunoosakhi-logo.png",
+    slug: "sunoosakhi",
     gradient: "from-pink-500/20 to-purple-600/20",
     border: "border-pink-500/30",
     accent: "#ec4899",
@@ -43,6 +45,7 @@ const projects = [
     "Full-featured HR management app with persistent background location tracking — employee location is tracked continuously from check-in to check-out, even when the app is closed. Includes leave management, sales target tracking, client visit logging, and real-time admin notices.",
   tags: ["Flutter", "REST APIs", "Background Location", "HR Tech", "Foreground Service"],
   logo: "/images/praso-logo.png",  // ← emoji ki jagah
+ slug: "hrms",
  gradient: "from-red-500/20 to-orange-600/20",
 border: "border-red-500/30",
 accent: "#ef4444",
@@ -55,11 +58,12 @@ accent: "#ef4444",
 {
   title: "CricPG - Live Cricket",
   playStore: "https://play.google.com/store/apps/details?id=com.iottive.cricket_app",
-  appStore: "https://apps.apple.com/in/app/cricpg/id6468638424?l=mr&platform=watch",
+  appStore: "https://apps.apple.com/in/app/cricpg/id6468638424",
   description:
     "Real-time cricket score app with 5K+ downloads on Google Play. Built with WebSockets for instant live match updates, plus live scores, upcoming matches, and complete past match history on Android and iOS.",
   tags: ["Flutter", "WebSocket", "Real-time", "REST APIs", "Sports Tech"],
-   logo: "/images/cricpg-logo.png",  // ← emoji ki jagah
+   logo: "/images/cricpg-logo.png",
+ slug: "cricpg",
  gradient: "from-blue-500/20 to-indigo-600/20",
 border: "border-blue-500/30",
 accent: "#3b82f6",
@@ -158,7 +162,11 @@ export default function Projects() {
                 </div>
               </div>
 
-              <h3 className="font-bold text-white text-lg mb-2 font-heading">{project.title}</h3>
+              <h3 className="font-bold text-white text-lg mb-2 font-heading">
+                <a href={`/projects/${project.slug}`} className="hover:text-cyan-300 transition-colors">
+                  {project.title}
+                </a>
+              </h3>
               <p className="text-slate-400 text-sm leading-relaxed mb-5">{project.description}</p>
 
               {/* Highlights */}

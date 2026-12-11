@@ -17,5 +17,10 @@ export default function sitemap(): MetadataRoute.Sitemap {
       changeFrequency: "yearly",
       priority: 0.5,
     },
+    ...["digicash", "sunoosakhi", "hrms", "cricpg"].map((slug) => ({
+      url: `https://gauravchavda.in/projects/${slug}`,
+      changeFrequency: "monthly" as const,
+      priority: 0.8,
+    })),
   ];
 }

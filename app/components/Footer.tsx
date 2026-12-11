@@ -1,6 +1,7 @@
 "use client";
 
 import { Mail } from "lucide-react";
+import Link from "next/link";
 import { GithubIcon } from "./GithubIcon";
 import { LinkedInIcon } from "./LinkedInIcon";
 
@@ -16,6 +17,13 @@ export default function Footer() {
             Gaurav Chavda<span className="text-cyan-400"></span>
           </span>
         </div>
+
+        <nav aria-label="Footer navigation" className="flex items-center gap-4 text-xs text-slate-500">
+          <Link href="/#projects" className="hover:text-cyan-400">Projects</Link>
+          <Link href="/#about" className="hover:text-cyan-400">About</Link>
+          <Link href="/#contact" className="hover:text-cyan-400">Contact</Link>
+          <Link href="/privacy-policy" className="hover:text-cyan-400">Privacy</Link>
+        </nav>
 
         <p className="text-slate-600 text-sm">
           © {new Date().getFullYear()} Gaurav Chavda · Flutter Developer · Ahmedabad, India

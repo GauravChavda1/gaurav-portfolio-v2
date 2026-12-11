@@ -68,7 +68,7 @@ export default function Contact() {
           <span className="text-cyan-400 text-sm font-medium uppercase tracking-widest">Get In Touch</span>
           <h2 className="text-3xl sm:text-4xl font-bold text-white mt-2">Let&apos;s Build Your Next Mobile App</h2>
           <p className="text-slate-400 mt-4 text-lg max-w-xl mx-auto">
-            Available for Flutter Developer roles, freelance builds, and long-term product collaborations.
+            Available for Flutter Developer roles, freelance app development, app maintenance, and long-term product collaborations.
           </p>
         </motion.div>
 
