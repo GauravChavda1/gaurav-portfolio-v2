@@ -20,10 +20,10 @@ export const metadata: Metadata = {
   icons: {
     icon: { url: "/favicon.png", type: "image/png", sizes: "256x256" },
   },
-  title: "Gaurav Chavda | Flutter Developer Ahmedabad",
+  title: "Gaurav Chavda | Flutter Developer in Ahmedabad | Android & iOS Apps",
 
   description:
-    "Flutter Developer with 3.5+ years of experience building production mobile applications using Flutter, Dart, Firebase, REST APIs, MVVM and BLoC. Based in Ahmedabad, India.",
+    "Flutter Developer in Ahmedabad with 4+ years of experience building Android and iOS apps with Flutter, Firebase, REST APIs, WebSockets, MVVM, and BLoC.",
 
   keywords: [
     "Gaurav Chavda",
@@ -64,9 +64,9 @@ export const metadata: Metadata = {
     type: "website",
     locale: "en_IN",
     url: "https://gauravchavda.in",
-    title: "Gaurav Chavda | Flutter Developer",
+    title: "Gaurav Chavda | Flutter Developer in Ahmedabad",
     description:
-      "Flutter Developer with 3.5+ years of experience building high-performance mobile applications with Flutter, Dart, Firebase and modern architecture.",
+      "Flutter Developer in Ahmedabad with 4+ years of experience building high-performance Android and iOS apps with Flutter, Dart, Firebase, and modern architecture.",
     siteName: "Gaurav Chavda Portfolio",
 
     images: [
@@ -81,9 +81,9 @@ export const metadata: Metadata = {
 
   twitter: {
     card: "summary_large_image",
-    title: "Gaurav Chavda | Flutter Developer",
+    title: "Gaurav Chavda | Flutter Developer in Ahmedabad",
     description:
-      "Flutter Developer with 3.5+ years of experience building production mobile applications.",
+      "Flutter Developer in Ahmedabad with 4+ years of experience building production Android and iOS applications.",
     images: ["https://gauravchavda.in/preview.png"],
   },
 };

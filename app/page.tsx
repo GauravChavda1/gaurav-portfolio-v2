@@ -11,26 +11,41 @@ import Footer from "./components/Footer";
 export default function Home() {
   const jsonLd = {
     "@context": "https://schema.org",
-    "@type": "Person",
-    name: "Gaurav Chavda",
-    jobTitle: "Flutter Developer",
+    "@type": "ProfilePage",
+    name: "Gaurav Chavda — Flutter Developer",
     url: "https://gauravchavda.in",
-    email: "gauravchavda3430@gmail.com",
-    telephone: "+919904525377",
-    address: {
-      "@type": "PostalAddress",
-      addressLocality: "Ahmedabad",
-      addressRegion: "Gujarat",
-      addressCountry: "IN",
+    mainEntity: {
+      "@type": "Person",
+      name: "Gaurav Chavda",
+      jobTitle: "Flutter Developer",
+      description: "Flutter Developer in Ahmedabad with 4+ years of experience building Android and iOS applications.",
+      url: "https://gauravchavda.in",
+      image: "https://gauravchavda.in/images/gaurav-chavda-portrait.webp",
+      email: "gauravchavda3430@gmail.com",
+      telephone: "+919904525377",
+      address: {
+        "@type": "PostalAddress",
+        addressLocality: "Ahmedabad",
+        addressRegion: "Gujarat",
+        addressCountry: "IN",
+      },
+      sameAs: [
+        "https://www.linkedin.com/in/gauravchavda",
+        "https://github.com/GauravChavda1",
+      ],
+      knowsAbout: [
+        "Flutter", "Dart", "Firebase", "Mobile Development",
+        "MVVM", "BLoC", "GetX", "REST APIs", "WebSockets",
+      ],
     },
-    sameAs: [
-      "https://www.linkedin.com/in/gauravchavda",
-      "https://github.com/GauravChavda1",
-    ],
-    knowsAbout: [
-      "Flutter", "Dart", "Firebase", "Mobile Development",
-      "MVVM", "BLoC", "GetX", "REST APIs",
-    ],
+  };
+
+  const websiteJsonLd = {
+    "@context": "https://schema.org",
+    "@type": "WebSite",
+    name: "Gaurav Chavda Portfolio",
+    url: "https://gauravchavda.in",
+    description: "Portfolio of Gaurav Chavda, a Flutter Developer in Ahmedabad.",
   };
 
   return (
@@ -38,6 +53,10 @@ export default function Home() {
       <script
         type="application/ld+json"
         dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }}
+      />
+      <script
+        type="application/ld+json"
+        dangerouslySetInnerHTML={{ __html: JSON.stringify(websiteJsonLd) }}
       />
       <Navbar />
       <Hero />

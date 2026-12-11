@@ -46,7 +46,7 @@ export default function About() {
             transition={{ duration: 0.7, delay: 0.1 }}
           >
             <p className="text-slate-300 text-lg leading-relaxed mb-6">
-              I&apos;m <strong className="text-white">Gaurav Chavda</strong>, a Flutter Developer based in Ahmedabad, India, with 3.5+ years of experience building production mobile applications for Android and iOS.
+              I&apos;m <strong className="text-white">Gaurav Chavda</strong>, a Flutter Developer based in Ahmedabad, India, with 4+ years of experience building production mobile applications for Android and iOS.
             </p>
             <p className="text-slate-400 leading-relaxed mb-6">
               My work spans fintech wallets, community platforms, HR technology, and live sports apps. I&apos;ve delivered real-time updates with WebSockets, background location tracking, secure authentication, Firebase integrations, and maintainable app architecture.

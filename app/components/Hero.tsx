@@ -10,7 +10,7 @@ const badges = ["Flutter", "Dart", "Firebase", "REST APIs", "MVVM", "BLoC"];
 
 const statsCards = [
   { icon: <Layers size={16} />, label: "Projects", value: "10+" },
-  { icon: <Zap size={16} />, label: "Experience", value: "3.5+ Yrs" },
+  { icon: <Zap size={16} />, label: "Experience", value: "4+ Yrs" },
   { icon: <Star size={16} />, label: "Award", value: "EotQ" },
 ];
 
