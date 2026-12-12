@@ -139,16 +139,17 @@ Resume
               transition={{ delay: 0.6 }}
               className="flex items-center gap-4 mt-8 justify-center lg:justify-start"
             >
-              <span className="text-slate-600 text-xs uppercase tracking-widest">Connect</span>
+              <span className="text-slate-400 text-xs uppercase tracking-widest">Connect</span>
               <div className="flex gap-3">
                 {[
-                  { href: "https://github.com/GauravChavda1", icon: <GithubIcon size={18} /> },
-                  { href: "https://www.linkedin.com/in/gauravchavda", icon: <LinkedInIcon size={18} /> },
-                  { href: "mailto:gauravchavda3430@gmail.com", icon: <Mail size={18} /> },
-                ].map((s, i) => (
+                  { href: "https://github.com/GauravChavda1", label: "GitHub profile", icon: <GithubIcon size={18} /> },
+                  { href: "https://www.linkedin.com/in/gauravchavda", label: "LinkedIn profile", icon: <LinkedInIcon size={18} /> },
+                  { href: "mailto:gauravchavda3430@gmail.com", label: "Email Gaurav Chavda", icon: <Mail size={18} aria-hidden="true" /> },
+                ].map((s) => (
                   <a
-                    key={i}
+                    key={s.href}
                     href={s.href}
+                    aria-label={s.label}
                     target="_blank"
                     rel="noopener noreferrer"
                     className="w-9 h-9 rounded-lg glass-card flex items-center justify-center text-slate-400 hover:text-cyan-400 hover:border-cyan-500/40 transition-all"
@@ -219,7 +220,7 @@ Resume
 
             {/* Location */}
             <div className="mt-6 text-center">
-              <span className="text-slate-500 text-sm">📍 Ahmedabad, Gujarat, India</span>
+              <span className="text-slate-400 text-sm">📍 Ahmedabad, Gujarat, India</span>
             </div>
           </motion.div>
         </div>
@@ -232,7 +233,7 @@ Resume
           transition={{ delay: 1 }}
           className="flex justify-center mt-20"
         >
-          <a href="#about" className="flex flex-col items-center gap-2 text-slate-600 hover:text-slate-400 transition-colors">
+          <a href="#about" className="flex flex-col items-center gap-2 text-slate-400 hover:text-white transition-colors">
             <span className="text-xs uppercase tracking-widest">Scroll</span>
             <ArrowDown size={16} className="animate-bounce" />
           </a>

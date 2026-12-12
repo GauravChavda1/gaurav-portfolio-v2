@@ -172,7 +172,7 @@ export default function Projects() {
               {/* Highlights */}
               <ul className="mb-5 space-y-1.5">
                 {project.highlights.map((h) => (
-                  <li key={h} className="flex items-center gap-2 text-slate-500 text-xs">
+                  <li key={h} className="flex items-center gap-2 text-slate-400 text-xs">
                     <span className="w-1 h-1 rounded-full" style={{ background: project.accent }} />
                     {h}
                   </li>

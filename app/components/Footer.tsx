@@ -25,22 +25,23 @@ export default function Footer() {
           <Link href="/privacy-policy" className="hover:text-cyan-400">Privacy</Link>
         </nav>
 
-        <p className="text-slate-600 text-sm">
+        <p className="text-slate-400 text-sm">
           © {new Date().getFullYear()} Gaurav Chavda · Flutter Developer · Ahmedabad, India
         </p>
 
         <div className="flex items-center gap-3">
           {[
-            { href: "https://github.com/GauravChavda1", icon: <GithubIcon size={16} /> },
-            { href: "https://www.linkedin.com/in/gauravchavda", icon: <LinkedInIcon size={16} /> },
-            { href: "mailto:gauravchavda3430@gmail.com", icon: <Mail size={16} /> },
-          ].map((s, i) => (
+            { href: "https://github.com/GauravChavda1", label: "GitHub profile", icon: <GithubIcon size={16} /> },
+            { href: "https://www.linkedin.com/in/gauravchavda", label: "LinkedIn profile", icon: <LinkedInIcon size={16} /> },
+            { href: "mailto:gauravchavda3430@gmail.com", label: "Email Gaurav Chavda", icon: <Mail size={16} aria-hidden="true" /> },
+          ].map((s) => (
             <a
-              key={i}
+              key={s.href}
               href={s.href}
+              aria-label={s.label}
               target={s.href.startsWith("http") ? "_blank" : undefined}
               rel={s.href.startsWith("http") ? "noopener noreferrer" : undefined}
-              className="w-8 h-8 rounded-lg glass-card flex items-center justify-center text-slate-500 hover:text-cyan-400 transition-colors"
+              className="w-8 h-8 rounded-lg glass-card flex items-center justify-center text-slate-400 hover:text-cyan-400 transition-colors"
             >
               {s.icon}
             </a>
